@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Image Resizer Tool</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f6f8fa;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            width: 380px;
+            margin: 60px auto;
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 2px 16px rgba(0,0,0,0.08);
+            padding: 28px 38px 34px 38px;
+        }
+        h2 {
+            text-align: center;
+            color: #3766d5;
+            margin-bottom: 25px;
+        }
+        label {
+            font-weight: 600;
+            margin-top: 13px;
+            display: block;
+        }
+        input[type="file"] {
+            margin-bottom: 17px;
+            margin-top: 4px;
+        }
+        input[type="number"] {
+            width: 65px;
+            padding: 7px 5px;
+            margin-right: 8px;
+            border-radius: 6px;
+            border: 1px solid #b0bacf;
+            margin-top: 4px;
+        }
+        input[type="submit"] {
+            background: #3766d5;
+            color: #fff;
+            border: none;
+            padding: 11px 28px;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 1rem;
+            letter-spacing: 0.2px;
+            cursor: pointer;
+            margin-top: 18px;
+            display: block;
+            width: 100%;
+        }
+        input[type="submit"]:hover {
+            background: #274a8e;
+        }
+        .footer {
+            text-align: center;
+            color: #7d889a;
+            font-size: 0.94rem;
+            margin-top: 24px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Image Resizer Tool</h2>
+        <form action="/resize" method="post" enctype="multipart/form-data">
+            <label>Select image to resize:</label>
+            <input type="file" name="image" accept="image/*" required>
+            <div style="margin-bottom:14px;"></div>
+            <label>Width:</label>
+            <input type="number" name="width" min="1" placeholder="e.g. 400" required>
+            <label>Height:</label>
+            <input type="number" name="height" min="1" placeholder="e.g. 400" required>
+            <input type="submit" value="Resize Image">
+        </form>
+    </div>
+    <div class="footer">
+        &copy; 2025 Image Resizer Tool | Internship Project
+    </div>
+</body>
+</html>
